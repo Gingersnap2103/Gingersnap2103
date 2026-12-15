@@ -6,11 +6,28 @@
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:FDA4BA,100:53d1df&height=2"/>
 </p>
-<p align="center">
-My name is Sophie Bates <br>
-🌱 I am currently completing my MSc Computer Science <br>
-🌱 I am currently working on:
+<h2>About Me</h2>
+<p>
+<strong>Sophie Bates</strong><br>
+Comp Sci student and Psych grad <br>
+Based in Manchester, UK
 </p>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:FDA4BA,100:53d1df&height=2"/>
+</p>
+
+<h2> My Background: </h2><br>
+<p>
+<b>BSc Psychology from University of Sheffield</b><br>
+Graduated 2025 <br>
+<br>
+<b>MSc Computer Science at Manchester Metropolitan University</b><br>
+Graduating Autumn 2027
+</p>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:FDA4BA,100:53d1df&height=2"/>
+</p>
+<h2>Current Projects:</h2>
 <ul>
   <li>Stock management system for a board game store built in Java</li>
   <li>Vet clinic database for record storage built in MariaDB using SQL</li>

@@ -37,7 +37,15 @@ Graduating Autumn 2027
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:FDA4BA,100:53d1df&height=2"/>
 </p>
-
+<h2>Events Attended:</h2>
+<ul>
+  <li>ShefJam Game Jam Event May 2026</li>
+  <li>SpyHack Hackathon 2026</li>
+  <li> Upcoming: MMU Hackathon 2027</li>
+</ul>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:FDA4BA,100:53d1df&height=2"/>
+</p>
 <p align="center">
 <img src="https://komarev.com/ghpvc/?username=Gingersnap2103&label=Visitors&color=FDA4BA"/>  <a href="https://www.linkedin.com/in/sophie-lauren-bates">
   <img src="https://img.shields.io/badge/LinkedIn-Profile-informational?style=flat&logo=linkedin&logoColor=white&color=53d1df" alt="LinkedIn Badge" />
